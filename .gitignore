@@ -13,9 +13,6 @@ yolo26n.pt
 __pycache__/
 *.pyc
 
-# 阶段二（放 detect 分支，主分支不含）—— 注意 /detect/ 只匹配根目录
-/detect/
-
 # 冗余的预测结果图 / 验证结果 / 冒烟测试（只提交最终训练的 rm11s）
 runs/predict_imgs/
 runs/predict_view/

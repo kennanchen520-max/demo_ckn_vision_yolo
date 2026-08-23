@@ -1,0 +1,18 @@
+  # 编译产物（别人自己编译）
+  build/
+
+  # onnxruntime 库（使用者自己安装，不提交）
+  onnxruntime-linux-x64-1.29.0/
+  *.tgz
+
+  # 生成的结果（提交时保留少量截图即可）
+  results/
+
+  # 测试视频（太大）
+  *.mp4
+  *.avi
+
+  # IDE / 系统文件
+  .vscode/
+  .idea/
+  *.save
