@@ -1,0 +1,24 @@
+# 数据集（不提交）
+data/
+
+# 内部规划文档（不提交）
+docs/
+
+# 下载的预训练权重（非训练产物）
+yolo11n.pt
+yolo11s.pt
+yolo26n.pt
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 阶段二（放 detect 分支，主分支不含）—— 注意 /detect/ 只匹配根目录
+/detect/
+
+# 冗余的预测结果图 / 验证结果 / 冒烟测试（只提交最终训练的 rm11s）
+runs/predict_imgs/
+runs/predict_view/
+runs/detect/runs/
+runs/detect/val/
+runs/detect/val-2/
